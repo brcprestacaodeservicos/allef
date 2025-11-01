@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Allef Imports — Tecnologia & Qualidade</title>
+
+  <!-- Google Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-top container">
+      <a class="logo" href="/">Allef <span>Imports</span></a>
+
+      <form class="search-bar" onsubmit="event.preventDefault();">
+        <input id="searchInput" type="search" placeholder="Busque por produtos, marcas ou categorias..." aria-label="Buscar">
+        <button aria-label="Buscar"><i class="fas fa-search"></i></button>
+      </form>
+
+      <div class="header-actions">
+        <button id="darkToggle" class="icon-btn" aria-label="Alternar modo"><i class="fas fa-moon"></i></button>
+        <a class="action-item" href="#"><i class="fas fa-user-circle"></i></a>
+        <button id="cartBtn" class="icon-btn" aria-label="Carrinho"><i class="fas fa-shopping-cart"></i><span id="cartCount">0</span></button>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <div class="container">
+        <ul class="nav-list">
+          <li><a href="#">Categorias</a></li>
+          <li><a href="#">Super Ofertas</a></li>
+          <li><a href="#">Mais Vendidos</a></li>
+          <li><a href="#">Outlet</a></li>
+          <li><a href="#">Fale Conosco</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>Tecnologia & Qualidade <span>Premium</span></h1>
+        <p>Seleção curada dos melhores importados com preços competitivos e entrega confiável.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#">Ver Lançamentos</a>
+          <a class="btn outline" href="#">Ver Ofertas</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="https://via.placeholder.com/520x360?text=Allef+Imports" alt="Banner Allef Imports">
+      </div>
+    </section>
+
+    <section class="container product-section">
+      <h2 class="section-title">Ofertas Irresistíveis</h2>
+
+      <div class="product-grid">
+        <!-- Product cards -->
+        <article class="product-card" data-id="1">
+          <figure class="product-media">
+            <img src="https://via.placeholder.com/450x450?text=Smartwatch+X9+Pro" alt="Smartwatch X9 Pro">
+            <figcaption class="badge sale">-20%</figcaption>
+          </figure>
+          <div class="product-body">
+            <h3>Smartwatch X9 Pro Importado</h3>
+            <p class="installments">10x de R$ 19,99 sem juros</p>
+            <p class="prices"><span class="old">R$ 249,90</span> <strong class="current">R$ 199,90</strong></p>
+            <button class="btn full add-to-cart">Adicionar ao Carrinho</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="2">
+          <figure class="product-media">
+            <img src="https://via.placeholder.com/450x450?text=Fones+Bluetooth+ANC" alt="Fones Bluetooth ANC">
+            <figcaption class="badge free">Frete Grátis</figcaption>
+          </figure>
+          <div class="product-body">
+            <h3>Fones Bluetooth Premium ANC</h3>
+            <p class="installments">À vista com 10% OFF</p>
+            <p class="prices"><span class="old">R$ 389,99</span> <strong class="current">R$ 349,99</strong></p>
+            <button class="btn full add-to-cart">Adicionar ao Carrinho</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="3">
+          <figure class="product-media">
+            <img src="https://via.placeholder.com/450x450?text=C%C3%A2mera+4K" alt="Câmera 4K">
+          </figure>
+          <div class="product-body">
+            <h3>Câmera de Segurança Ultra HD 4K</h3>
+            <p class="installments">12x de R$ 41,58</p>
+            <p class="prices"><strong class="current">R$ 499,00</strong></p>
+            <button class="btn full add-to-cart">Adicionar ao Carrinho</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="4">
+          <figure class="product-media">
+            <img src="https://via.placeholder.com/450x450?text=Mini+Projetor+1080p" alt="Mini Projetor 1080p">
+          </figure>
+          <div class="product-body">
+            <h3>Mini Projetor Portátil 1080p</h3>
+            <p class="installments">10x de R$ 54,99 sem juros</p>
+            <p class="prices"><strong class="current">R$ 549,90</strong></p>
+            <button class="btn full add-to-cart">Adicionar ao Carrinho</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Atendimento</h4>
+        <ul>
+          <li><a href="#">Central de Ajuda</a></li>
+          <li><a href="#">Rastrear Pedido</a></li>
+          <li><a href="#">Trocas e Devoluções</a></li>
+          <li><a href="#">Suporte Técnico</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Sobre a Allef Imports</h4>
+        <ul>
+          <li><a href="#">Quem Somos</a></li>
+          <li><a href="#">Nossas Políticas</a></li>
+          <li><a href="#">Trabalhe Conosco</a></li>
+          <li><a href="#">Programa de Afiliados</a></li>
+        </ul>
+      </div>
+
+      <div class="security-info">
+        <h4>Segurança</h4>
+        <p>Compra com segurança — criptografia SSL e pagamento protegido.</p>
+        <img src="https://via.placeholder.com/180x60?text=Selos+de+Seguran%C3%A7a" alt="Selos de Segurança">
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <p>&copy; 2025 Allef Imports. Todos os direitos reservados. CNPJ: XX.XXX.XXX/0001-XX</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
